@@ -1,0 +1,114 @@
+/* ======================================= */
+/* 1. STYLING UMUM BODY DAN LAYOUT */
+/* ======================================= */
+
+body {
+    /* Mengatur tinggi minimum agar konten terpusat (terutama untuk halaman login) */
+    background-color: #f8f9fa; /* Latar belakang abu-abu muda */
+    min-height: 100vh;
+}
+
+.container.mt-4 {
+    padding-top: 15px; /* Sedikit padding di bawah navbar */
+    padding-bottom: 30px;
+}
+
+/* ======================================= */
+/* 2. STYLING UNTUK FORMULIR LOGIN (CARD) */
+/* ======================================= */
+
+/* Mengoverride styling card Bootstrap untuk tampilan modern */
+.card {
+    border: none;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); /* Bayangan yang lebih menonjol */
+    border-radius: 15px; /* Sudut lebih melengkung */
+    max-width: 400px; 
+    width: 100%;
+}
+
+.logo i {
+    font-size: 55px; /* Ikon lebih besar */
+    color: #007bff; /* Warna biru primer */
+}
+
+/* ======================================= */
+/* 3. STYLING INPUT FIELD DENGAN IKON */
+/* ======================================= */
+
+.form-input {
+    margin-bottom: 20px;
+}
+
+.form-input label {
+    font-weight: 600;
+    margin-bottom: 5px;
+    display: block;
+    color: #343a40;
+}
+
+.form-input input.form-control {
+    padding-left: 45px; /* Ruang lebih besar untuk ikon */
+    border-radius: 8px;
+    height: 48px; /* Ketinggian input yang nyaman */
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.form-input input.form-control:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25); /* Efek fokus Bootstrap */
+}
+
+/* Posisi absolut untuk ikon di dalam input */
+.form-input .fas {
+    position: absolute;
+    top: 50%; /* Posisikan vertikal di tengah */
+    left: 15px;
+    transform: translateY(-50%);
+    color: #adb5bd; /* Warna ikon yang lembut */
+    pointer-events: none; /* Agar tidak menghalangi klik pada input */
+}
+
+/* ======================================= */
+/* 4. STYLING TOMBOL LOGIN */
+/* ======================================= */
+
+.btn-login {
+    background-color: #007bff;
+    border-color: #007bff;
+    border-radius: 8px;
+    font-weight: bold;
+    padding: 10px 0;
+    font-size: 1.1rem;
+    transition: background-color 0.3s;
+}
+
+.btn-login:hover {
+    background-color: #0056b3;
+    border-color: #0056b3;
+}
+
+/* ======================================= */
+/* 5. PENYEMPURNAAN NAVBAR (Opsional) */
+/* ======================================= */
+
+.navbar-brand {
+    font-weight: bold;
+    font-size: 1.25rem;
+}
+
+.navbar-nav .nav-link {
+    font-weight: 500;
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+    transition: color 0.3s;
+}
+
+.navbar-nav .nav-link:hover {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.navbar-nav .nav-link.active {
+    font-weight: bold;
+    color: #fff !important; /* Pastikan teks aktif berwarna putih */
+    border-bottom: 3px solid #fff; /* Garis bawah pada menu aktif */
+}
